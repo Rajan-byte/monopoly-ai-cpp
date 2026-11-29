@@ -28,29 +28,26 @@ The project combines object-oriented programming, personality-driven AI, strateg
 - Input validation and automated testing
 
 
+
 ## Gameplay Screenshots
 
 ### Main Menu
-![Main Menu](screenshots/main-menu.png)
+![Main Menu](./main-menu.png)
 
 ### ASCII Game Board
-![Game Board](screenshots/game-board.png)
+![Game Board](./game-board.png)
 
 ### AI Personality Selection
-![AI Personality](screenshots/ai-personality.png)
+![AI Personality](./ai-personality.png)
 
-### Explainable AI Decision-Making
-The AI evaluates financial risk, property value, and available cash before making purchasing decisions.
-
-![AI Decision](screenshots/ai-decision.png)
+### AI Decision-Making
+![AI Decision](./ai-decision.png)
 
 ### AI Trading and Negotiation
-Players can exchange trade offers and negotiate property prices with the AI opponent.
-
-![AI Trading](screenshots/ai-trading.png)
+![AI Trading](./ai-trading.png)
 
 ### Automated Test Results
-![Test Results](screenshots/test-results.png)
+![Test Results](./test-results.png)
 
 
 ## AI Decision-Making
